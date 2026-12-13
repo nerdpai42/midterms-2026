@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-12T11:22:05Z",
+ "updatedAt": "2026-12-13T03:09:42Z",
  "source": "https://www.nbcnews.com/politics/2026-elections/house-results",
  "sourceName": "NBC News",
  "house": {
   "D": 260,
-  "R": 173,
-  "uncalled": 2
+  "R": 175,
+  "uncalled": 0
  },
  "senate": {
   "D": 56,
@@ -130,8 +130,8 @@
   },
   "LA": {
    "D": 1,
-   "R": 3,
-   "u": 2
+   "R": 5,
+   "u": 0
   },
   "IL": {
    "D": 14,
@@ -263,6 +263,5 @@
    "R": 5,
    "u": 0
   }
- },
- "note": "Resultados parciais; atualiza a cada 30 minutos"
+ }
 }
